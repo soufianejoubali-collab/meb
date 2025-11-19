@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Fan Event</title>
+    
+    <!-- Load Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Load Fonts: Inter (Professional) & Luckiest Guy (Game Theme) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Luckiest+Guy&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f172a;
+            background-image: 
+                linear-gradient(to bottom, rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.9)),
+                url('https://i.postimg.cc/BZyRZcQJ/855974.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #e2e8f0;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Glassmorphism Card Style */
+        .glass-card {
+            background: rgba(17, 24, 39, 0.75);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Premium Gold Gradient Text */
+        .text-gold-gradient {
+            background: linear-gradient(to bottom, #fcd34d, #f59e0b);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-shadow: 0px 2px 10px rgba(245, 158, 11, 0.2);
+        }
+
+        /* Modern Primary Button */
+        .btn-primary {
+            background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.2), 0 2px 4px -1px rgba(0, 0, 0, 0.1);
+            transition: all 0.2s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.3);
+            filter: brightness(1.1);
+        }
+
+        .btn-primary:active {
+            transform: translateY(1px);
+        }
+
+        /* Badge Style */
+        .badge-unofficial {
+            background: rgba(245, 158, 11, 0.1);
+            color: #fbbf24;
+            border: 1px solid rgba(245, 158, 11, 0.2);
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        /* Utilities */
+        .font-game { font-family: 'Luckiest Guy', cursive; }
+        
+        .feature-icon {
+            background: rgba(255,255,255,0.05);
+            border-radius: 50%;
+            padding: 8px;
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center p-4">
+
+    <!-- Header / Nav Area (Adds Professionalism) -->
+    <nav class="absolute top-0 left-0 w-full p-6 flex justify-between items-center pointer-events-none">
+        <div class="text-xs font-bold tracking-widest text-slate-500 uppercase">Fan Event Hub</div>
+    </nav>
+
+    <!-- Main Content Card -->
+    <div class="glass-card w-full max-w-[480px] rounded-3xl overflow-hidden relative">
+        
+        <!-- Header Image Banner -->
+        <div class="relative h-32 bg-gradient-to-b from-blue-900/50 to-slate-900/50 flex items-center justify-center border-b border-white/5">
+            <div class="absolute inset-0 opacity-30 bg-[url('https://i.postimg.cc/BZyRZcQJ/855974.jpg')] bg-cover bg-center"></div>
+            <img src="https://i.postimg.cc/QMCdGJdd/439ff954a22605b33e5eb9de219905ef.png" alt="Clash Royale" class="h-16 w-auto relative z-10 drop-shadow-lg">
+        </div>
+
+        <div class="p-8 text-center">
+            
+            <!-- Status Badge -->
+            <div class="inline-flex items-center justify-center px-3 py-1 rounded-full badge-unofficial uppercase font-bold tracking-wider mb-6">
+                Limited Time Event
+            </div>
+
+            <h1 class="text-3xl md:text-4xl font-game text-white mb-2 tracking-wide">
+                Community <span class="text-gold-gradient">Event</span>
+            </h1>
+            
+            <p class="text-slate-400 text-sm md:text-base mb-8 leading-relaxed font-light">
+                Welcome to the fan event. Participate in community tasks to unlock exclusive digital content.
+            </p>
+
+            <!-- The Action Button -->
+            <!-- Replaced the "Click to Get" with "View Available Rewards" to sound like a service -->
+            <a href="https://clashofclansreward.store/cl/i/1xojje" target="_blank" class="btn-primary w-full block py-4 rounded-xl font-semibold text-white text-lg mb-8">
+                View Available Rewards
+            </a>
+
+            <!-- Professional Grid Features -->
+            <div class="grid grid-cols-3 gap-4 border-t border-white/10 pt-6 mb-2">
+                <div class="flex flex-col items-center">
+                    <div class="feature-icon text-blue-400">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <span class="text-[10px] uppercase tracking-wider text-slate-500 font-bold">Verified</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="feature-icon text-blue-400">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                    </div>
+                    <span class="text-[10px] uppercase tracking-wider text-slate-500 font-bold">Secure</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="feature-icon text-blue-400">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <span class="text-[10px] uppercase tracking-wider text-slate-500 font-bold">Instant</span>
+                </div>
+            </div>
+
+        </div>
+        
+        <!-- Professional Footer Area -->
+        <div class="bg-black/40 p-4 text-center border-t border-white/5">
+            <div class="flex justify-center gap-4 opacity-50 mb-4">
+                 <img src="https://i.postimg.cc/qvh1bgPn/5a902db97f96951c82922874.png" class="h-6" alt="App Store">
+                 <img src="https://i.postimg.cc/4x7WLnD1/5a902dbf7f96951c82922875.png" class="h-6" alt="Play Store">
+            </div>
+            
+            <p class="text-[10px] text-slate-600 leading-relaxed max-w-xs mx-auto">
+                This material is unofficial and is not endorsed by Supercell. For more information see Supercell's Fan Content Policy: www.supercell.com/fan-content-policy.
+            </p>
+            
+            <div class="flex justify-center gap-3 mt-4 text-[10px] text-slate-500">
+                <a href="#" class="hover:text-slate-300 transition-colors">Privacy</a>
+                <span>•</span>
+                <a href="#" class="hover:text-slate-300 transition-colors">Terms</a>
+                <span>•</span>
+                <a href="#" class="hover:text-slate-300 transition-colors">Contact</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
